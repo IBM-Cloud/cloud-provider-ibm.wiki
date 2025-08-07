@@ -1,7 +1,5 @@
 The names of git branches in this repo match the associated Kubernetes version they are associated with.
 
-Each of the OpenShift versions is based on a specific Kubernetes version level.  
-
 | Kubernetes Version | OpenShift Version |
 |:------------------:|:-----------------:|
 | 1.34 | 4.21 |
@@ -13,3 +11,4 @@ Each of the OpenShift versions is based on a specific Kubernetes version level.
 | 1.28 | 4.15 |
 | 1.27 | 4.14 |
 
+Each of the OpenShift versions is based on a specific Kubernetes version level.  
