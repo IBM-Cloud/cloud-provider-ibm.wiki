@@ -27,7 +27,7 @@ The following steps are required to create a new branch for a new Kubernetes rel
      - Update the GO version
    - Run: `go mod tidy`
 
-1. Run a local build of the repo: `make all`.  Fix all errors that are reported until the build of the new branch completes cleanly.
+1. Run a local build of the repo: `make all`. Fix each error until the the new branch compiles cleanly.
 
 1. Check in / merge the new branch  
 
