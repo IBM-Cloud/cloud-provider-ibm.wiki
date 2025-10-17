@@ -2,7 +2,7 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Determine the version of latest [Kubernetes Releases](https://github.com/kubernetes/kubernetes/releases)
 
-1. Click on that release to get to Github source code. Locate the [go.mod](https://github.com/kubernetes/kubernetes/blob/v1.35.0-alpha.1/go.mod) to determine the GO version for this new release
+1. Click on that release to get to the Github source code. Locate the [go.mod](https://github.com/kubernetes/kubernetes/blob/v1.35.0-alpha.1/go.mod) to determine the GO version for this new release
 
 1. Create new [Label](https://github.com/IBM-Cloud/cloud-provider-ibm/labels) for the new release: "release-1.xx"
 
@@ -10,24 +10,24 @@ The following steps are required to create a new branch for a new Kubernetes rel
    - Bring up the top level, [default page](https://github.com/IBM-Cloud/cloud-provider-ibm) of the repo
    - In the `Branch` drop-down menu, enter the name for the new branch: `release-<major>.<minor>` where `<major>.<minor>` is the Kubernetes major and minor version (e.g. `release-1.35`)
 
-1. Check out the new branch and make the following updates:
+1. Locally check out the new branch and make the following updates:
 
    - Update [dependabot.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/dependabot.yml) configuration
    - Update [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/kube-update.yml#L36) Github Action workflow
    - Update [golangci-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/golangci-update.yml#L14) Github Action workflow 
-   - Update the `go.mod`:
+   - Update `go.mod`:
        - Update the GO version
        - Update each of the direct `k8s.io` modules to new release/patch level (such as v0.35.0-alpha.1)
          - NOTE: The k8s.io libraries are `v0.` where as the actual Kubernetes release is `v1.`
        - Remove all indirect references to the `k8s.io` modules
 
-1. Update the GO version installed on laptop to match the Kubernetes release GO version (it is OK for laptop to be at a newer version of GO)
+1. Update the GO version installed on laptop to match this Kubernetes release GO version (it is OK for laptop to be at a newer version of GO)
 
 1. Run: `go mod tidy` to download the GO dependencies and refresh the `go.sum` file with the new libraries 
 
 1. Run: `make all` to perform a local build of the repo. Fix all errors until the the new branch compiles cleanly.
 
-1. Check in / merge the new branch
+1. Check in / merge the changes to the new branch
 
 1. Make sure the Github actions build the branch cleanly
 
