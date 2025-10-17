@@ -7,7 +7,7 @@ The following steps are required to create a new branch for a new Kubernetes rel
 1. Create new [Label](https://github.com/IBM-Cloud/cloud-provider-ibm/labels) for the new release: "release-1.xx"
 
 1. Create new branch for this new Kubernetes release
-   - Bring up the top level, [default page](https://github.com/IBM-Cloud/cloud-provider-ibm) of the repo
+   - Bring up the top level, [default page](https://github.com/IBM-Cloud/cloud-provider-ibm) of this repo
    - In the `Branch` drop-down menu, enter the name for the new branch: `release-<major>.<minor>` where `<major>.<minor>` is the Kubernetes major and minor version (e.g. `release-1.35`)
 
 1. Locally check out the new branch and make the following updates:
@@ -16,8 +16,8 @@ The following steps are required to create a new branch for a new Kubernetes rel
    - Update [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/kube-update.yml#L36) Github Action workflow
    - Update [golangci-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/golangci-update.yml#L14) Github Action workflow 
    - Update `go.mod`:
-       - Update the GO version
-       - Update each of the direct `k8s.io` modules to new release/patch level (such as v0.35.0-alpha.1)
+       - Update the [GO version](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/go.mod#L3)
+       - Update each of the [direct `k8s.io` modules](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/go.mod#L15-L21) to new release/patch level (such as v0.35.0-alpha.1)
          - NOTE: The k8s.io libraries are `v0.` where as the actual Kubernetes release is `v1.`
        - Remove all indirect references to the `k8s.io` modules
 
