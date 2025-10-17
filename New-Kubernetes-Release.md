@@ -42,6 +42,6 @@ The following steps are required to create a new branch for a new Kubernetes rel
    - .github/workflows/kube-update.yml
    - .github/dependabot.yml
 
-1. Update the [Kubernetes-to-OpenShift-releases](https://github.com/IBM-Cloud/cloud-provider-ibm/wiki/Kubernetes-to-OpenShift-releases) with the new release
+1. Update the [Kubernetes-to-OpenShift-releases](https://github.com/IBM-Cloud/cloud-provider-ibm/wiki/Kubernetes-to-OpenShift-releases) Wiki page with the new release
 
 1. Within 24 hours, the [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/kube-update.yml#L36) Github Action workflow will run and update the remaining files in the new branch to the new Kubernetes release
