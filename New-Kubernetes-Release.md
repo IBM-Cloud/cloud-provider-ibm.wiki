@@ -3,7 +3,7 @@ The following steps are required to create a new branch for a new Kubernetes rel
 1. Create new [Label](https://github.com/IBM-Cloud/cloud-provider-ibm/labels) for the new release.  "release-1.xx"
 
 1. Create new branch for this new Kubernetes release
-   - Select the current branch from which the new branch will be created. 
+   - Select the current default branch which will be used as the starting point of the new branch
    - In the `Find or create a branch...` field under the `Branch` drop-down menu, enter the new branch name `release-<major>.<minor>` where `<major>.<minor>` is the Kubernetes major and minor version (e.g. `release-1.35`)
 
 1. Update [dependabot.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/dependabot.yml) configuration
