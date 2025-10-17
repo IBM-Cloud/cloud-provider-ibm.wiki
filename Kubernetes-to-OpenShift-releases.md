@@ -2,6 +2,7 @@ Each git branch in this repo is associated with a specific Kubernetes version.
 
 | Kubernetes Version | OpenShift Version |
 |:------------------:|:-----------------:|
+| 1.35 | 4.22 |
 | 1.34 | 4.21 |
 | 1.33 | 4.20 |
 | 1.32 | 4.19 |
