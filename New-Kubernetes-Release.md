@@ -29,7 +29,9 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Run a local build of the repo: `make all`. Fix each error until the the new branch compiles cleanly.
 
-1. Check in / merge the new branch  
+1. Check in / merge the new branch
+
+1. Make sure the Github actions build the branch cleanly
 
 1. Make the new branch the "default" branch for the repository. This is done in the repo [Settings](https://github.com/IBM-Cloud/cloud-provider-ibm/settings) under the `Branches` tab
 
