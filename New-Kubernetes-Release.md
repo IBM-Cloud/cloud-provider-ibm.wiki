@@ -32,3 +32,5 @@ The following steps are required to create a new branch for a new Kubernetes rel
 1. Check in / merge the new branch  
 
 1. Make the new branch the "default" branch for the repository. This is done in the repo [Settings](https://github.com/IBM-Cloud/cloud-provider-ibm/settings) under the `Branches` tab
+
+1. Update the [Kubernetes-to-OpenShift-releases](https://github.com/IBM-Cloud/cloud-provider-ibm/wiki/Kubernetes-to-OpenShift-releases) with the new release 
