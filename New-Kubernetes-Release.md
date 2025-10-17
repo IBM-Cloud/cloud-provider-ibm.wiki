@@ -12,18 +12,19 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Update [golangci-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.34/.github/workflows/golangci-update.yml#L14) Github Action workflow 
 
-1. `go.mod` and `go.sum` dependencies are kept up to date with the [dependabot](https://github.com/IBM-Cloud/cloud-provider-ibm/actions/workflows/dependabot/dependabot-updates). 
-   Dependabot will not generate the initial pull request to update the `go.mod` from prior version of k8s modules to an "alpha" version.
-   The initial `go.mod` update for the new release needs to be done manually.
-   
-   - Ensure you have correct version of GO installed on laptop
-   - Checkout the new release branch that just created 
+1. Determine the version of latest [Kubernetes Releases](https://github.com/kubernetes/kubernetes/releases)
+
+1. Click on that release to get to github source code.  Located the [go.mod](https://github.com/kubernetes/kubernetes/blob/v1.35.0-alpha.1/go.mod) to determine the the GO version
+
+1. Update the `go.mod` with the information retrieved in the previous two steps
+
+   - Install version of GO to match what is being used for the release (or newer) 
+   - Checkout the new release branch that was just created 
    - Update `go.mod`:
-     - Change each of the direct `k8s.io` modules to new release/patch level
+     - Change each of the direct `k8s.io` modules to new release/patch level (such as v0.35.0-alpha.1)
+       - NOTE: The GO libraries are `v0.` where as the Kubernetes release is `v1.`
      - Remove all indirect references to `k8s.io` modules that are using the old release
+     - Update the GO version
    - Run: `go mod tidy`
-   - Check the `go.mod` that it contains the correct version of GO, if not then edit it manually and rerun: `go mod tidy`
-   - Create pull request
-   - Get the pull request reviewed and merged
 
 1. The new branch needs to be made the "default" branch for the repository. This is done in the repo [Settings](https://github.com/IBM-Cloud/cloud-provider-ibm/settings) under the `Branches` tab
