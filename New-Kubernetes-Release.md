@@ -26,8 +26,9 @@ The following steps are required to create a new branch for a new Kubernetes rel
      - Remove all indirect references to `k8s.io` modules that are using the old release
      - Update the GO version
    - Run: `go mod tidy`
-   - Check in / merge changes 
 
-1. Make sure that cloud provider code compiles cleanly with on the new branch. Fix all errors that are reported
+1. Run a local build of the repo: `make all`.  Fix all errors that are reported until the build of the new branch completes cleanly.
+
+1. Check in / merge the new branch  
 
 1. Make the new branch the "default" branch for the repository. This is done in the repo [Settings](https://github.com/IBM-Cloud/cloud-provider-ibm/settings) under the `Branches` tab
