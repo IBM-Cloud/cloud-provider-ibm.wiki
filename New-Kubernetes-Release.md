@@ -6,11 +6,11 @@ The following steps are required to create a new branch for a new Kubernetes rel
    - Select the current branch from which the new branch will be created. 
    - In the `Find or create a branch...` field under the `Branch` drop-down menu, enter the new branch name `release-<major>.<minor>` where `<major>.<minor>` is the Kubernetes major and minor version (e.g. `release-1.35`)
 
-1. Update [dependabot.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.34/.github/dependabot.yml) configuration
+1. Update [dependabot.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/dependabot.yml) configuration
 
-1. Update [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.34/.github/workflows/kube-update.yml#L36) Github Action workflow 
+1. Update [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/kube-update.yml#L36) Github Action workflow 
 
-1. Update [golangci-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.34/.github/workflows/golangci-update.yml#L14) Github Action workflow 
+1. Update [golangci-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/golangci-update.yml#L14) Github Action workflow 
 
 1. Determine the version of latest [Kubernetes Releases](https://github.com/kubernetes/kubernetes/releases)
 
@@ -43,3 +43,5 @@ The following steps are required to create a new branch for a new Kubernetes rel
    - .github/dependabot.yml
 
 1. Update the [Kubernetes-to-OpenShift-releases](https://github.com/IBM-Cloud/cloud-provider-ibm/wiki/Kubernetes-to-OpenShift-releases) with the new release
+
+1. Within 24 hours, the [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.35/.github/workflows/kube-update.yml#L36) Github Action workflow will run and update the remaining files in the new branch to the new Kubernetes release
