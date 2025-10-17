@@ -1,6 +1,6 @@
 The following steps are required to create a new branch for a new Kubernetes release:
 
-1. Determine the version of latest [Kubernetes Releases](https://github.com/kubernetes/kubernetes/releases)
+1. Determine the version of latest [Kubernetes Releases](https://github.com/kubernetes/kubernetes/releases) such as "v1.35.0-alpha.1".
 
 1. Click on that release to get to the Github source code. Locate the [go.mod](https://github.com/kubernetes/kubernetes/blob/v1.35.0-alpha.1/go.mod) to determine the GO version for this new release
 
