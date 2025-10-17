@@ -30,4 +30,4 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Make sure that cloud provider code compiles cleanly with on the new branch. Fix all errors that are reported
 
-1. The new branch needs to be made the "default" branch for the repository. This is done in the repo [Settings](https://github.com/IBM-Cloud/cloud-provider-ibm/settings) under the `Branches` tab
+1. Make the new branch the "default" branch for the repository. This is done in the repo [Settings](https://github.com/IBM-Cloud/cloud-provider-ibm/settings) under the `Branches` tab
