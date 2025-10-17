@@ -37,6 +37,7 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Delete files no longer needed in the previous "default" branch
 
+   - .github/workflows/dispatch-pr-create.yml
    - .github/workflows/golangci-update.yml
    - .github/workflows/kube-update.yml
    - .github/dependabot.yml
