@@ -10,6 +10,8 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Update [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.34/.github/workflows/kube-update.yml#L36) Github Action workflow 
 
+1. Update [golangci-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.34/.github/workflows/golangci-update.yml#L14) Github Action workflow 
+
 1. `go.mod` and `go.sum` dependencies are kept up to date with the [dependabot](https://github.com/IBM-Cloud/cloud-provider-ibm/actions/workflows/dependabot/dependabot-updates). 
    Dependabot will not generate the initial pull request to update the `go.mod` from prior version of k8s modules to an "alpha" version.
    The initial `go.mod` update for the new release needs to be done manually.
