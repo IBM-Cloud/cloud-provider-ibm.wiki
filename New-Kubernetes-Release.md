@@ -6,7 +6,7 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Create new [Label](https://github.com/IBM-Cloud/cloud-provider-ibm/labels) for the new release: "release-1.xx"
 
-1. Create new branch for this new Kubernetes release
+1. Create a new branch for the new Kubernetes release
    - Bring up the top level, [default page](https://github.com/IBM-Cloud/cloud-provider-ibm) of this repo
    - In the `Branch` drop-down menu, enter the name for the new branch: `release-<major>.<minor>` where `<major>.<minor>` is the Kubernetes major and minor version (e.g. `release-1.35`)
 
