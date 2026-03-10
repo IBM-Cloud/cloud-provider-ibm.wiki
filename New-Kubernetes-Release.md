@@ -38,6 +38,6 @@ The following steps are required to create a new branch for a new Kubernetes rel
 
 1. Update the [Kubernetes-to-OpenShift-releases](https://github.com/IBM-Cloud/cloud-provider-ibm/wiki/Kubernetes-to-OpenShift-releases) Wiki page with the new release
 
-1. Update all references/links on this Wiki page to the new release.  
+1. Select "Run workflow" in the [kube-update GitHub Action workflow](https://github.com/IBM-Cloud/cloud-provider-ibm/actions/workflows/kube-update.yml) to create a PR to update the remaining files in the new branch to the new Kubernetes release. Review and approve the PR. 
 
-1. Within 24 hours, the [kube-update.yml](https://github.com/IBM-Cloud/cloud-provider-ibm/blob/release-1.36/.github/workflows/kube-update.yml#L36) Github Action workflow will run and create a PR to update the remaining files in the new branch to the new Kubernetes release
+1. Update all references/links on this Wiki page to the new release.  
