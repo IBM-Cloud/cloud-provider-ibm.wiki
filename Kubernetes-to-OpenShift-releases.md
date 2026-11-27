@@ -16,4 +16,3 @@ Each git branch in this repo is associated with a specific Kubernetes version.
 | 1.27 | 4.14 |
 
 Each OpenShift version is based on a specific Kubernetes version.  
-2026-06-30: OpenShift 5.0 should be released "soon". This table will be updated after this.  
